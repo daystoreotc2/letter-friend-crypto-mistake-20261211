@@ -1,9 +1,8 @@
-# Write the Letter a Friend Needs After Their First Crypto Mistake
+# letter-friend-crypto-mistake-20261211
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![free entry](https://img.shields.io/badge/entry-free-green)
-![Node stdlib](https://img.shields.io/badge/Node-stdlib%20only-brightgreen)
-![700 chars max](https://img.shields.io/badge/length-%E2%89%A4700%20chars-orange)
+[![make.fun · u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.svg)](https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![rank](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/daystoreotc2/letter-friend-crypto-mistake-20261211/rank.svg)](https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![reward](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/daystoreotc2/letter-friend-crypto-mistake-20261211/reward.svg)](https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
 
 A short, warm letter to a friend after their first crypto mistake: it names
 the sick feeling of refreshing the screen, keeps one honest lesson (never
